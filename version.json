@@ -9,7 +9,7 @@
   "package": "com.fengbox.app",
   "minSdk": 24,
   "targetSdk": 36,
-  "apk": "https://github.com/yfsongm-cpu/fengbox-update/releases",
+  "apk": "https://aka.doubaocdn.com/s/1ot9zC3DPD",
   "notes": [
     "首屏不再联网：去掉字体外链，改用系统字体，断网/联网打开一致，也不向任何服务器发请求",
     "自动备份改存应用私有目录，不再写公共「下载 / FengBox」；每天一份只留最近 7 份，旧备份首次启动自动迁移",
