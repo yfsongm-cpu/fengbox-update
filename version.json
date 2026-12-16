@@ -5,12 +5,12 @@
   "versionCode": 1300,
   "date": "2026-12-16",
   "size": 1906163,
-  "sha256": "bec6ff5e8c7dd02dabf7cb31e46a90d168b6f466d0717d531499fa9857024f10",
+  "sha256": "e6fa49e2189848ac3fb21466aec7f6528a323ddc7ec39f9f722e50cc65879bb4",
   "package": "com.fengbox.app",
   "minSdk": 24,
   "targetSdk": 36,
-  "apk": "https://aka.doubaocdn.com/s/1ot9zC3DPD",
+  "apk": "https://aka.doubaocdn.com/s/F20s2ytU5m",
   "notes": [
-    "链路验证用临时清单：确认「发现新版本 → 去下载」能打开直链下载"
+    "链路验证用临时清单：确认「去下载」能在应用内直接下包"
   ]
 }
