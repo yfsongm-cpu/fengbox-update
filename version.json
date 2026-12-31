@@ -1,19 +1,17 @@
 {
   "app": "FengBox",
   "name": "FengBox 本地账本",
-  "version": "1.2.0",
-  "versionCode": 20000,
+  "version": "1.2.1",
+  "versionCode": 20100,
   "date": "2026-12-31",
   "size": 4343624,
-  "sha256": "fc76d43f5c455510075b20d3fb62aac83f557a62b2b5ce31ff8bd61297601a80",
+  "sha256": "3a79d4921d596fdef1cf07b879b38c8be967d6fd45d759bc15c028b80873fb67",
   "package": "com.fengbox.app",
   "minSdk": 24,
   "targetSdk": 36,
-  "apk": "https://aka.doubaocdn.com/s/mfG2BkWj4W",
+  "apk": "https://aka.doubaocdn.com/s/mntHwPZUP2",
   "notes": [
-    "正式版 1.2.0：整包回到纯本机，账号与云端同步全部下线，不用登录任何账号",
-    "备份页改名「资料与备份」：备份到本地 / 从本地恢复 / 从文件导入 + 自动备份开关（开启绿色、关闭灰色）",
-    "数据为空不写任何备份文件，首开备份区保持空白；「我的」页按钮改为「备份」",
-    "设置页与说明文字里所有云端、同步措辞一并改掉，数据只留在这台手机上"
+    "修复「说一句」语音按钮：点过之后不再把麦克风图标的源码当文字显示，按钮恢复成「麦克风图标 + 说一句」",
+    "换新手机、或识别不可用而立刻退出录音时，按钮同样正确还原，不再留乱码"
   ]
 }
