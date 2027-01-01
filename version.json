@@ -1,17 +1,18 @@
 {
   "app": "FengBox",
   "name": "FengBox 本地账本",
-  "version": "1.2.1",
-  "versionCode": 20100,
-  "date": "2026-12-31",
-  "size": 4343624,
-  "sha256": "3a79d4921d596fdef1cf07b879b38c8be967d6fd45d759bc15c028b80873fb67",
+  "version": "1.2.2",
+  "versionCode": 20200,
+  "date": "2027-01-01",
+  "size": 4351816,
+  "sha256": "948302e791edf712609ad2019e876c38ad545b4860626fb32d5b3a0f0628bc8f",
   "package": "com.fengbox.app",
   "minSdk": 24,
   "targetSdk": 36,
-  "apk": "https://aka.doubaocdn.com/s/mntHwPZUP2",
+  "apk": "https://aka.doubaocdn.com/s/D8tSzIyLHU",
   "notes": [
-    "修复「说一句」语音按钮：点过之后不再把麦克风图标的源码当文字显示，按钮恢复成「麦克风图标 + 说一句」",
-    "换新手机、或识别不可用而立刻退出录音时，按钮同样正确还原，不再留乱码"
+    "语音「说一句」：麦克风没授权时不再假装正在录音，弹层直接给「开启麦克风」按钮，点一下去开权限",
+    "识别服务卡住不出结果时 6 秒自动复位并提示，不会再出现「再点没反应」",
+    "记账金额统一两位小数：四格 KPI、今日、月历格、我的页统计都显示 ¥xx.xx"
   ]
 }
